@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Luka 👋
+### Estudiante de Ingeniería en Sistemas | Entusiasta de la Tecnología
 
-<!--
-**lukaschnola-debug/lukaschnola-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy un desarrollador en formación con una fuerte base lógica y creativa. Me apasiona resolver problemas complejos y estoy construyendo mi camino hacia el desarrollo de software profesional.
 
-Here are some ideas to get you started:
+- 🔭 **Actualmente trabajando en:** Proyectos de simulación de Backend y Frontend interactivo.
+- 🌱 **Aprendiendo:** Node.js, Arquitectura Cloud y Docker.
+- ♟️ **Enfoque:** Me gusta combinar la lógica algorítmica con soluciones creativas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Mi Caja de Herramientas
+- **Lenguajes:** JavaScript (ES6+), SQL, HTML5, CSS3.
+- **Herramientas:** Git/GitHub, VSCode, Docker (Básico).
+- **Metodologías:** Scrum/Agile mindset.
+
+---
+*¡Listo para nuevos desafíos y oportunidades laborales!*
